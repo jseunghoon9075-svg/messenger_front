@@ -8,7 +8,6 @@ import { connectSocket, sendSocketMessage } from '../socket/chatSocket';
 const ChatPage = () => {
 
     console.log("ChatPage 렌더됨");
-    const roomId = 1;
     const userId = "alslrnf";
 
     const [messages, setMessages] = useState<Message[]>([]);
